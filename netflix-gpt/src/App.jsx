@@ -1,15 +1,12 @@
 import { useState } from "react";
-import heroImg from "./assets/hero.png";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "./assets/vite.svg";
 import "./App.css";
+import Body from "./components/Body";
 
 function App() {
-  const [count, setCount] = useState(0);
-
+console.log('app loaded')
   return (
     <>
-      <h1 className='font-bold bg-amber-900'>Welcome to Netflix</h1>
+      <Body/>
     </>
   );
 }
